@@ -1,0 +1,44 @@
+ques =["What is the capital of India?","What is the capital of USA?","What is the capital of UK?","What is the capital of Australia?","What is the capital of Japan?","What is the capital of China?","What is the capital of France?","What is the capital of Germany?","What is the capital of Italy?", "What is the capital of Spain?","What is the capital of Canada?","What is the capital of Brazil?","What is the capital of Russia?","What is the capital of South Africa?", "What is the capital of Mexico?"]
+
+c_ans= ["Delhi","Washi","London","Can","Tokyo","Beijing","Paris","Berlin","Rome","Madrid","Ottawa","Brasilia","Moscow","Pretoria", "Mexico City"]
+score =0
+for i in range(len(ques)):
+  print(ques[i])
+  ans=input()
+  
+  # if ans == c_ans[i]:
+  if ans.strip().lower() == c_ans[i].lower():
+    print("Correct Answer")
+    score=score+1
+  else:
+   print("Wrong Answer")
+   print("You scored",score,"answers correct")
+   break
+
+if (score<5):
+  print("You win 0")
+elif(score==5):
+ print("You win 10000")
+elif (score == 6):
+ print("You win 20000")
+elif (score==7):
+ print("You win 320000")
+elif (score==8):
+ print("You win 640000")
+elif (score==9):
+ print("You win 1250000")
+elif (score==10):
+ print("You win 2500000")
+elif (score==11):
+  print("You win 5000000")
+elif (score==12):
+  print("You win 1crore")
+elif (score==13):
+  print("You win 3 crore")
+elif (score==14):
+  print("You win 5 crore")
+elif (score==15):
+  print("You win 7 crore")
+  print("$$$$$$$$Jackpot $$$$$$$$$$")
+
+
